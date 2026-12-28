@@ -1,4 +1,14 @@
 job_id,skill
+greenhouse:anthropic:5507727008,SQL
+greenhouse:anthropic:5507727008,Python
+greenhouse:reddit:8282760,SQL
+greenhouse:reddit:8282760,Python
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,SQL
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Python
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Excel
+ashby:sardine:641082af-8e20-498d-a646-4ec115ac5e6a,Python
+ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,SQL
+ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,Statistics
 greenhouse:adyen:8269079,SQL
 greenhouse:adyen:8269079,Tableau
 greenhouse:affirm:8039471003,SQL
@@ -73,8 +83,6 @@ greenhouse:anthropic:5464234008,SQL
 greenhouse:anthropic:5464234008,Python
 greenhouse:anthropic:4973067008,Python
 greenhouse:anthropic:4973067008,Machine learning
-greenhouse:anthropic:5507727008,SQL
-greenhouse:anthropic:5507727008,Python
 greenhouse:anthropic:5510796008,SQL
 greenhouse:anthropic:5510796008,Python
 greenhouse:anthropic:5448733008,Python
@@ -106,8 +114,8 @@ greenhouse:attentive:4516928009,SQL
 greenhouse:attentive:4516928009,Excel
 greenhouse:block:5485151008,SQL
 greenhouse:block:5485151008,Excel
-greenhouse:braze:8509644,Tableau
 greenhouse:braze:8509889,Tableau
+greenhouse:braze:8509644,Tableau
 greenhouse:braze:8400152,SQL
 greenhouse:braze:8400152,Python
 greenhouse:braze:8400152,Tableau
@@ -118,22 +126,22 @@ greenhouse:braze:8400082,Python
 greenhouse:braze:8400082,Tableau
 greenhouse:braze:8400082,Power BI
 greenhouse:braze:8400082,Statistics
-greenhouse:brex:8983321002,SQL
-greenhouse:brex:8983321002,Excel
 greenhouse:brex:8983338002,SQL
 greenhouse:brex:8983338002,Excel
 greenhouse:brex:8983326002,SQL
 greenhouse:brex:8983326002,Excel
+greenhouse:brex:8983321002,SQL
+greenhouse:brex:8983321002,Excel
 greenhouse:brex:8783482002,SQL
 greenhouse:brex:8783482002,Python
 greenhouse:brex:8783482002,Statistics
 greenhouse:brex:8783482002,Machine learning
-greenhouse:brex:8605062002,Python
-greenhouse:brex:8605062002,Statistics
-greenhouse:brex:8605070002,Python
-greenhouse:brex:8605070002,Statistics
 greenhouse:brex:8605074002,Python
 greenhouse:brex:8605074002,Statistics
+greenhouse:brex:8605070002,Python
+greenhouse:brex:8605070002,Statistics
+greenhouse:brex:8605062002,Python
+greenhouse:brex:8605062002,Statistics
 greenhouse:c3iot:8738918002,Python
 greenhouse:c3iot:8738918002,R
 greenhouse:c3iot:8738918002,Statistics
@@ -145,16 +153,16 @@ greenhouse:celonis:7885877003,Python
 greenhouse:celonis:7885877003,Tableau
 greenhouse:celonis:7885877003,Power BI
 greenhouse:celonis:7885877003,Machine learning
-greenhouse:celonis:7885816003,SQL
-greenhouse:celonis:7885816003,Python
-greenhouse:celonis:7885816003,Tableau
-greenhouse:celonis:7885816003,Power BI
-greenhouse:celonis:7885816003,Machine learning
 greenhouse:celonis:7885881003,SQL
 greenhouse:celonis:7885881003,Python
 greenhouse:celonis:7885881003,Tableau
 greenhouse:celonis:7885881003,Power BI
 greenhouse:celonis:7885881003,Machine learning
+greenhouse:celonis:7885816003,SQL
+greenhouse:celonis:7885816003,Python
+greenhouse:celonis:7885816003,Tableau
+greenhouse:celonis:7885816003,Power BI
+greenhouse:celonis:7885816003,Machine learning
 greenhouse:coinbase:8464288,SQL
 greenhouse:coinbase:8464288,Python
 greenhouse:crunchyroll:8168309,SQL
@@ -259,10 +267,10 @@ greenhouse:lyft:8986952002,Machine learning
 greenhouse:lyft:8908005002,Python
 greenhouse:lyft:8908005002,Statistics
 greenhouse:lyft:8908005002,Machine learning
-greenhouse:lyft:8995781002,SQL
-greenhouse:lyft:8995781002,Python
 greenhouse:lyft:8995808002,SQL
 greenhouse:lyft:8995808002,Python
+greenhouse:lyft:8995781002,SQL
+greenhouse:lyft:8995781002,Python
 greenhouse:mongodb:8488379,SQL
 greenhouse:mongodb:8488379,Excel
 greenhouse:mongodb:8400945,Excel
@@ -307,10 +315,10 @@ greenhouse:purestorage:8237850,Python
 greenhouse:purestorage:8237850,Statistics
 greenhouse:purestorage:8237850,Machine learning
 greenhouse:purestorage:8356594,Machine learning
+greenhouse:qualtrics:8397241,SQL
+greenhouse:qualtrics:8397241,Excel
 greenhouse:qualtrics:8279179,Excel
 greenhouse:qualtrics:8279179,Power BI
-greenhouse:reddit:8282760,SQL
-greenhouse:reddit:8282760,Python
 greenhouse:relativity:8909695002,Python
 greenhouse:relativity:8909695002,R
 greenhouse:riotgames:8356716,SQL
@@ -319,10 +327,10 @@ greenhouse:riotgames:8356372,SQL
 greenhouse:riotgames:8356372,Python
 greenhouse:riotgames:8356372,Tableau
 greenhouse:riotgames:8356372,Statistics
-greenhouse:ripple:8328949,R
 greenhouse:ripple:8328928,R
 greenhouse:ripple:8328916,R
 greenhouse:ripple:8328926,R
+greenhouse:ripple:8328949,R
 greenhouse:ripple:7980840,R
 greenhouse:robinhood:8379685,Excel
 greenhouse:robinhood:8464636,SQL
@@ -428,16 +436,11 @@ greenhouse:spacex:8946222002,SQL
 greenhouse:spacex:8946222002,Python
 greenhouse:spacex:8946222002,Tableau
 greenhouse:spacex:8946222002,Power BI
-greenhouse:spacex:8967220002,Excel
-greenhouse:spacex:8967231002,Excel
 greenhouse:spacex:8946053002,Excel
-greenhouse:spacex:8967228002,Excel
+greenhouse:spacex:8967231002,Excel
 greenhouse:spacex:8967230002,Excel
-greenhouse:spacex:8918421002,SQL
-greenhouse:spacex:8918421002,Excel
-greenhouse:spacex:8918421002,Tableau
-greenhouse:spacex:8918421002,Power BI
-greenhouse:spacex:8918421002,Statistics
+greenhouse:spacex:8967228002,Excel
+greenhouse:spacex:8967220002,Excel
 greenhouse:spacex:8917583002,SQL
 greenhouse:spacex:8917583002,Excel
 greenhouse:spacex:8917583002,Tableau
@@ -448,14 +451,19 @@ greenhouse:spacex:8940627002,Excel
 greenhouse:spacex:8940627002,Tableau
 greenhouse:spacex:8940627002,Power BI
 greenhouse:spacex:8940627002,Statistics
-greenhouse:spacex:8989110002,SQL
-greenhouse:spacex:8989110002,Statistics
+greenhouse:spacex:8918421002,SQL
+greenhouse:spacex:8918421002,Excel
+greenhouse:spacex:8918421002,Tableau
+greenhouse:spacex:8918421002,Power BI
+greenhouse:spacex:8918421002,Statistics
+greenhouse:spacex:8989101002,SQL
+greenhouse:spacex:8989101002,Statistics
 greenhouse:spacex:8989102002,SQL
 greenhouse:spacex:8989102002,Statistics
 greenhouse:spacex:8983424002,SQL
 greenhouse:spacex:8983424002,Statistics
-greenhouse:spacex:8989101002,SQL
-greenhouse:spacex:8989101002,Statistics
+greenhouse:spacex:8989110002,SQL
+greenhouse:spacex:8989110002,Statistics
 greenhouse:spacex:8746439002,Python
 greenhouse:spacex:8746439002,Power BI
 greenhouse:spacex:8746439002,Statistics
@@ -502,12 +510,12 @@ greenhouse:spacex:8969125002,Python
 greenhouse:spacex:8861956002,Excel
 greenhouse:spacex:8957046002,Python
 greenhouse:spacex:8957046002,Excel
-greenhouse:spacex:8957048002,Python
-greenhouse:spacex:8957048002,Excel
 greenhouse:spacex:8957042002,Python
 greenhouse:spacex:8957042002,Excel
 greenhouse:spacex:8946216002,Python
 greenhouse:spacex:8946216002,Excel
+greenhouse:spacex:8957048002,Python
+greenhouse:spacex:8957048002,Excel
 greenhouse:stripe:8354560,SQL
 greenhouse:stripe:5601881,SQL
 greenhouse:stripe:5601881,Python
@@ -571,9 +579,6 @@ lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,Machine learning
 lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,SQL
 lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,Python
 lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,Statistics
-lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,SQL
-lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Python
-lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Excel
 lever:palantir:9aadca04-df88-4b46-95d8-c3b2628b30b0,Python
 lever:palantir:1b690123-1766-4e75-a0ef-0f58afa864b4,SQL
 lever:palantir:1b690123-1766-4e75-a0ef-0f58afa864b4,Python
@@ -795,7 +800,6 @@ ashby:openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a,Python
 ashby:ramp:29b679a8-9990-48c1-b91e-001c566ced27,SQL
 ashby:ramp:29b679a8-9990-48c1-b91e-001c566ced27,Python
 ashby:sardine:69de7022-6ef3-4dbd-8cbe-29468ff27ddc,SQL
-ashby:sardine:641082af-8e20-498d-a646-4ec115ac5e6a,Python
 ashby:saronic:7adbf108-33b8-4c32-97ca-70cf2722b47e,Excel
 ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,SQL
 ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,Python
@@ -810,7 +814,48 @@ ashby:wayve:424ef55e-7efc-45bd-8f8c-48b8b51cb617,SQL
 ashby:wayve:424ef55e-7efc-45bd-8f8c-48b8b51cb617,Python
 ashby:wayve:330f5ef2-63e5-4de1-aa2c-a7581a07ea1a,SQL
 ashby:wayve:330f5ef2-63e5-4de1-aa2c-a7581a07ea1a,Python
-ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,SQL
-ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,Statistics
 ashby:workos:26377b4d-b392-4fd7-b813-10c2920299f9,SQL
 ashby:workos:26377b4d-b392-4fd7-b813-10c2920299f9,Python
+workable:costello-medical:5A95B4D174,Excel
+workable:costello-medical:5A95B4D174,Statistics
+workable:costello-medical:83B11D802D,Excel
+workable:costello-medical:A0B0EF0458,Statistics
+smartrecruiters:averydennison:744000167011549,Excel
+smartrecruiters:averydennison:744000163239109,Excel
+smartrecruiters:boschgroup:744000162387249,SQL
+smartrecruiters:boschgroup:744000162387249,Excel
+smartrecruiters:boschgroup:744000161514719,Excel
+smartrecruiters:boschgroup:744000161514719,Power BI
+smartrecruiters:boschgroup:744000157525789,Excel
+smartrecruiters:continental:744000167033180,Excel
+smartrecruiters:continental:744000167033180,Power BI
+smartrecruiters:equinox:744000162396829,SQL
+smartrecruiters:equinox:744000162396829,Python
+smartrecruiters:equinox:744000162396829,Excel
+smartrecruiters:equinox:744000162396829,Tableau
+smartrecruiters:equinox:744000162396829,Power BI
+smartrecruiters:equinox:744000162396829,Statistics
+smartrecruiters:eurofins:744000167253503,Excel
+smartrecruiters:eurofins:744000165997139,Excel
+smartrecruiters:eurofins:744000164186810,Excel
+smartrecruiters:eurofins:744000164186810,Tableau
+smartrecruiters:eurofins:744000164186810,Power BI
+smartrecruiters:experian:744000164313322,SQL
+smartrecruiters:experian:744000161185369,SQL
+smartrecruiters:experian:744000161185369,Python
+smartrecruiters:experian:744000161185369,Statistics
+smartrecruiters:experian:744000161185369,Machine learning
+smartrecruiters:experian:744000158592724,SQL
+smartrecruiters:nielseniq:744000167742099,Excel
+smartrecruiters:nielseniq:744000167742099,Power BI
+smartrecruiters:sixt:744000161878690,SQL
+smartrecruiters:sixt:744000161878690,Excel
+smartrecruiters:sixt:744000161878690,Tableau
+smartrecruiters:westerndigital:744000161579164,SQL
+smartrecruiters:westerndigital:744000161579164,Tableau
+smartrecruiters:westerndigital:744000161579164,Power BI
+smartrecruiters:westerndigital:744000161579164,Statistics
+smartrecruiters:westerndigital:744000148348049,Excel
+smartrecruiters:westerndigital:744000148348049,Tableau
+smartrecruiters:westerndigital:744000148348049,Power BI
+smartrecruiters:wix2:744000167536744,SQL
