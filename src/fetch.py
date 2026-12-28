@@ -12,6 +12,9 @@ URLS = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs?content=true",
     "lever": "https://api.lever.co/v0/postings/{}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{}",
+    "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/{}/postings",
+    "workable": "https://www.workable.com/api/accounts/{}?details=true",
+    "recruitee": "https://{}.recruitee.com/api/offers/",
 }
 KEEP = re.compile(r"(?i)\b(data|analyst|analytics|business intelligence|consultant)\b")
 SKIP = re.compile(r"(?i)\bdata cent(er|re)\b")
@@ -54,8 +57,52 @@ def parse_ashby(data):
                          j["jobUrl"],
                          j.get("descriptionPlain") or j.get("descriptionHtml"))
 
+def join(*parts):
+    return ", ".join(p for p in parts if p)
 
-PARSERS = {"greenhouse": parse_greenhouse, "lever": parse_lever, "ashby": parse_ashby}
+
+def parse_workable(data):
+    for j in data["jobs"]:
+        yield record(j["shortcode"], j["title"],
+                     join(j.get("city"), j.get("state"), j.get("country")),
+                     j["url"], j.get("description"))
+
+
+def parse_recruitee(data):
+    for j in data["offers"]:
+        yield record(j["id"], j["title"], join(j.get("location"), j.get("country")),
+                     j["careers_url"],
+                     join(j.get("description"), j.get("requirements")))
+
+
+def get_smartrecruiters(slug):
+    base = URLS["smartrecruiters"].format(slug)
+    offset = 0
+    while True:
+        response = requests.get(base, params={"limit": 100, "offset": offset}, timeout=60)
+        response.raise_for_status()
+        data = response.json()
+        for j in data["content"]:
+            if not KEEP.search(j["name"]) or SKIP.search(j["name"]):
+                continue
+            time.sleep(0.5)  # one extra request per matching job
+            detail = requests.get(f"{base}/{j['id']}", timeout=60)
+            detail.raise_for_status()
+            d = detail.json()
+            sections = d.get("jobAd", {}).get("sections", {})
+            text = " ".join(s.get("text") or "" for s in sections.values()
+                            if isinstance(s, dict))
+            loc = j.get("location", {})
+            code = loc.get("country", "")
+            country = "United States" if code == "us" else f"non-domestic {code}"
+            yield record(j["id"], j["name"],
+                         join(loc.get("city"), loc.get("region"), country),
+                         d.get("postingUrl") or f"{base}/{j['id']}", text)
+        offset += 100
+        if offset >= data["totalFound"]:
+            return
+        
+PARSERS = {"greenhouse": parse_greenhouse, "lever": parse_lever, "ashby": parse_ashby, "workable": parse_workable, "recruitee": parse_recruitee}
 
 
 def main():
@@ -65,9 +112,12 @@ def main():
     for c in companies:
         ats, board = c["ats"], c["slug"]
         try:
-            response = requests.get(URLS[ats].format(board), timeout=60)
-            response.raise_for_status()
-            found = list(PARSERS[ats](response.json()))
+            if ats == "smartrecruiters":
+                found = list(get_smartrecruiters(board))
+            else:
+                response = requests.get(URLS[ats].format(board), timeout=60)
+                response.raise_for_status()
+                found = list(PARSERS[ats](response.json()))
         except (requests.RequestException, KeyError, ValueError) as error:
             print(f"Skipped {c['company']}: {error}")
             continue

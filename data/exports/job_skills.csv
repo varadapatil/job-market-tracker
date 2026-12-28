@@ -1,0 +1,816 @@
+job_id,skill
+greenhouse:adyen:8269079,SQL
+greenhouse:adyen:8269079,Tableau
+greenhouse:affirm:8039471003,SQL
+greenhouse:affirm:8039471003,Python
+greenhouse:affirm:8039471003,Statistics
+greenhouse:affirm:8039471003,Machine learning
+greenhouse:affirm:8207850003,Machine learning
+greenhouse:airbnb:8506861,SQL
+greenhouse:airbnb:8506861,Python
+greenhouse:airbnb:8506861,R
+greenhouse:airbnb:8506861,Statistics
+greenhouse:airbnb:8506861,Machine learning
+greenhouse:andurilindustries:5271811007,SQL
+greenhouse:andurilindustries:5271811007,Excel
+greenhouse:andurilindustries:5103907007,Python
+greenhouse:andurilindustries:4768437007,SQL
+greenhouse:andurilindustries:4768437007,Python
+greenhouse:andurilindustries:5278800007,SQL
+greenhouse:andurilindustries:5278800007,Python
+greenhouse:andurilindustries:5296416007,SQL
+greenhouse:andurilindustries:5296416007,Python
+greenhouse:andurilindustries:5267816007,SQL
+greenhouse:andurilindustries:5267816007,Python
+greenhouse:andurilindustries:5267816007,Tableau
+greenhouse:andurilindustries:5316144007,Excel
+greenhouse:andurilindustries:5330726007,Excel
+greenhouse:andurilindustries:5274458007,Excel
+greenhouse:andurilindustries:5274458007,Tableau
+greenhouse:andurilindustries:5329022007,Excel
+greenhouse:andurilindustries:5333947007,Excel
+greenhouse:andurilindustries:5327926007,Excel
+greenhouse:andurilindustries:5292823007,Statistics
+greenhouse:andurilindustries:5286764007,SQL
+greenhouse:andurilindustries:5286764007,Excel
+greenhouse:andurilindustries:5286764007,Tableau
+greenhouse:andurilindustries:5286764007,Power BI
+greenhouse:andurilindustries:4481618007,Python
+greenhouse:andurilindustries:5243376007,SQL
+greenhouse:andurilindustries:5243376007,Python
+greenhouse:andurilindustries:5243376007,Tableau
+greenhouse:andurilindustries:5243376007,Power BI
+greenhouse:andurilindustries:5243376007,Statistics
+greenhouse:andurilindustries:5317803007,SQL
+greenhouse:andurilindustries:5317803007,Python
+greenhouse:andurilindustries:5317803007,R
+greenhouse:andurilindustries:5317803007,Excel
+greenhouse:andurilindustries:5317803007,Tableau
+greenhouse:andurilindustries:5317803007,Power BI
+greenhouse:andurilindustries:5291892007,SQL
+greenhouse:andurilindustries:5291892007,Python
+greenhouse:andurilindustries:5291892007,Tableau
+greenhouse:andurilindustries:5291892007,Power BI
+greenhouse:andurilindustries:5328934007,Excel
+greenhouse:andurilindustries:5328934007,Tableau
+greenhouse:andurilindustries:5328934007,Power BI
+greenhouse:andurilindustries:5317629007,SQL
+greenhouse:andurilindustries:5317629007,Python
+greenhouse:andurilindustries:5317622007,SQL
+greenhouse:andurilindustries:5317622007,Excel
+greenhouse:andurilindustries:5317622007,Tableau
+greenhouse:andurilindustries:5317622007,Power BI
+greenhouse:andurilindustries:5312121007,SQL
+greenhouse:andurilindustries:5312121007,Python
+greenhouse:andurilindustries:5312121007,Tableau
+greenhouse:andurilindustries:5312121007,Power BI
+greenhouse:andurilindustries:5251002007,SQL
+greenhouse:andurilindustries:5293495007,SQL
+greenhouse:andurilindustries:5293495007,Python
+greenhouse:andurilindustries:5219428007,Python
+greenhouse:anthropic:5416829008,SQL
+greenhouse:anthropic:5464234008,SQL
+greenhouse:anthropic:5464234008,Python
+greenhouse:anthropic:4973067008,Python
+greenhouse:anthropic:4973067008,Machine learning
+greenhouse:anthropic:5507727008,SQL
+greenhouse:anthropic:5507727008,Python
+greenhouse:anthropic:5510796008,SQL
+greenhouse:anthropic:5510796008,Python
+greenhouse:anthropic:5448733008,Python
+greenhouse:anthropic:5319626008,SQL
+greenhouse:anthropic:5518026008,SQL
+greenhouse:anthropic:5518026008,Python
+greenhouse:anthropic:5518018008,SQL
+greenhouse:anthropic:5518018008,Python
+greenhouse:anthropic:5503554008,SQL
+greenhouse:anthropic:5503554008,Python
+greenhouse:anthropic:5518008008,SQL
+greenhouse:anthropic:5518008008,Python
+greenhouse:anthropic:5503213008,SQL
+greenhouse:anthropic:5503213008,Python
+greenhouse:anthropic:5506867008,SQL
+greenhouse:anthropic:5518016008,SQL
+greenhouse:anthropic:5518016008,Python
+greenhouse:anthropic:5494145008,SQL
+greenhouse:anthropic:5494145008,Python
+greenhouse:anthropic:5462966008,SQL
+greenhouse:anthropic:5462893008,Python
+greenhouse:anthropic:5311159008,SQL
+greenhouse:anthropic:5311159008,Python
+greenhouse:anthropic:5504612008,SQL
+greenhouse:anthropic:5504612008,Python
+greenhouse:anthropic:5504612008,Machine learning
+greenhouse:anthropic:5509366008,Excel
+greenhouse:attentive:4516928009,SQL
+greenhouse:attentive:4516928009,Excel
+greenhouse:block:5485151008,SQL
+greenhouse:block:5485151008,Excel
+greenhouse:braze:8509644,Tableau
+greenhouse:braze:8509889,Tableau
+greenhouse:braze:8400152,SQL
+greenhouse:braze:8400152,Python
+greenhouse:braze:8400152,Tableau
+greenhouse:braze:8400152,Power BI
+greenhouse:braze:8400152,Statistics
+greenhouse:braze:8400082,SQL
+greenhouse:braze:8400082,Python
+greenhouse:braze:8400082,Tableau
+greenhouse:braze:8400082,Power BI
+greenhouse:braze:8400082,Statistics
+greenhouse:brex:8983321002,SQL
+greenhouse:brex:8983321002,Excel
+greenhouse:brex:8983338002,SQL
+greenhouse:brex:8983338002,Excel
+greenhouse:brex:8983326002,SQL
+greenhouse:brex:8983326002,Excel
+greenhouse:brex:8783482002,SQL
+greenhouse:brex:8783482002,Python
+greenhouse:brex:8783482002,Statistics
+greenhouse:brex:8783482002,Machine learning
+greenhouse:brex:8605062002,Python
+greenhouse:brex:8605062002,Statistics
+greenhouse:brex:8605070002,Python
+greenhouse:brex:8605070002,Statistics
+greenhouse:brex:8605074002,Python
+greenhouse:brex:8605074002,Statistics
+greenhouse:c3iot:8738918002,Python
+greenhouse:c3iot:8738918002,R
+greenhouse:c3iot:8738918002,Statistics
+greenhouse:c3iot:8738918002,Machine learning
+greenhouse:c3iot:8175783002,Statistics
+greenhouse:c3iot:8175783002,Machine learning
+greenhouse:celonis:7885877003,SQL
+greenhouse:celonis:7885877003,Python
+greenhouse:celonis:7885877003,Tableau
+greenhouse:celonis:7885877003,Power BI
+greenhouse:celonis:7885877003,Machine learning
+greenhouse:celonis:7885816003,SQL
+greenhouse:celonis:7885816003,Python
+greenhouse:celonis:7885816003,Tableau
+greenhouse:celonis:7885816003,Power BI
+greenhouse:celonis:7885816003,Machine learning
+greenhouse:celonis:7885881003,SQL
+greenhouse:celonis:7885881003,Python
+greenhouse:celonis:7885881003,Tableau
+greenhouse:celonis:7885881003,Power BI
+greenhouse:celonis:7885881003,Machine learning
+greenhouse:coinbase:8464288,SQL
+greenhouse:coinbase:8464288,Python
+greenhouse:crunchyroll:8168309,SQL
+greenhouse:crunchyroll:8168309,Python
+greenhouse:crunchyroll:8168309,Tableau
+greenhouse:crunchyroll:8168309,Statistics
+greenhouse:crunchyroll:8168309,Machine learning
+greenhouse:databricks:6866538002,SQL
+greenhouse:databricks:6866538002,Python
+greenhouse:databricks:6866538002,Statistics
+greenhouse:databricks:6866538002,Machine learning
+greenhouse:databricks:8967979002,SQL
+greenhouse:databricks:8967979002,Python
+greenhouse:datadog:8312438,Excel
+greenhouse:datadog:8204554,Excel
+greenhouse:datadog:8204554,Tableau
+greenhouse:discord:8942144002,SQL
+greenhouse:discord:8942144002,Python
+greenhouse:discord:8942144002,Tableau
+greenhouse:discord:8865033002,SQL
+greenhouse:discord:8865033002,Excel
+greenhouse:doordashusa:8192187,Python
+greenhouse:doordashusa:8192116,SQL
+greenhouse:doordashusa:8192116,Python
+greenhouse:doordashusa:8192116,Tableau
+greenhouse:duolingo:8888848002,SQL
+greenhouse:duolingo:8888848002,Python
+greenhouse:duolingo:8888848002,R
+greenhouse:duolingo:8888848002,Statistics
+greenhouse:duolingo:8888848002,Machine learning
+greenhouse:epicgames:6238833004,SQL
+greenhouse:epicgames:6238833004,Python
+greenhouse:figma:6238480004,SQL
+greenhouse:figma:6238480004,Python
+greenhouse:figma:6238480004,R
+greenhouse:figma:6238480004,Statistics
+greenhouse:figma:6238480004,Machine learning
+greenhouse:figma:6215865004,SQL
+greenhouse:figma:6265726004,SQL
+greenhouse:figma:6265726004,Python
+greenhouse:figma:6265726004,R
+greenhouse:figma:6265726004,Statistics
+greenhouse:figma:6200626004,SQL
+greenhouse:figma:6200626004,Python
+greenhouse:figma:6200626004,R
+greenhouse:figma:6200626004,Statistics
+greenhouse:figma:6200626004,Machine learning
+greenhouse:figma:5551686004,SQL
+greenhouse:figma:5551686004,Python
+greenhouse:figma:5551686004,Machine learning
+greenhouse:figma:6249978004,SQL
+greenhouse:figma:6249978004,Python
+greenhouse:figma:6249978004,R
+greenhouse:figma:6249978004,Statistics
+greenhouse:flexport:8435053,SQL
+greenhouse:flexport:8435053,Excel
+greenhouse:gofundme:8380488,SQL
+greenhouse:gofundme:8380488,Python
+greenhouse:gofundme:8380488,Statistics
+greenhouse:gofundme:8380488,Machine learning
+greenhouse:gusto:8039553,SQL
+greenhouse:gusto:8039553,Python
+greenhouse:gusto:8039553,Statistics
+greenhouse:hellofresh:8331574,SQL
+greenhouse:hellofresh:8331574,Excel
+greenhouse:hellofresh:8335726,SQL
+greenhouse:hellofresh:8335726,Excel
+greenhouse:instacart:8488275,SQL
+greenhouse:instacart:8488275,Python
+greenhouse:instacart:8488275,R
+greenhouse:instacart:8488275,Statistics
+greenhouse:instacart:8488275,Machine learning
+greenhouse:intercom:8374568,SQL
+greenhouse:intercom:8374568,Python
+greenhouse:intercom:8374568,Statistics
+greenhouse:intercom:8374568,Machine learning
+greenhouse:launchdarkly:8202742003,Excel
+greenhouse:lightmatter:5473118008,Excel
+greenhouse:lucidmotors:5290782007,SQL
+greenhouse:lucidmotors:5290782007,Python
+greenhouse:lucidmotors:5290782007,Statistics
+greenhouse:lucidmotors:5290756007,Excel
+greenhouse:lucidmotors:5199841007,Python
+greenhouse:lyft:8796124002,SQL
+greenhouse:lyft:8796124002,Python
+greenhouse:lyft:8796124002,R
+greenhouse:lyft:8796124002,Statistics
+greenhouse:lyft:8796124002,Machine learning
+greenhouse:lyft:8767723002,SQL
+greenhouse:lyft:8767723002,Python
+greenhouse:lyft:8767723002,R
+greenhouse:lyft:8767723002,Statistics
+greenhouse:lyft:8767723002,Machine learning
+greenhouse:lyft:8856443002,SQL
+greenhouse:lyft:8856443002,Python
+greenhouse:lyft:8856443002,R
+greenhouse:lyft:8856443002,Statistics
+greenhouse:lyft:8856443002,Machine learning
+greenhouse:lyft:8986952002,Python
+greenhouse:lyft:8986952002,Statistics
+greenhouse:lyft:8986952002,Machine learning
+greenhouse:lyft:8908005002,Python
+greenhouse:lyft:8908005002,Statistics
+greenhouse:lyft:8908005002,Machine learning
+greenhouse:lyft:8995781002,SQL
+greenhouse:lyft:8995781002,Python
+greenhouse:lyft:8995808002,SQL
+greenhouse:lyft:8995808002,Python
+greenhouse:mongodb:8488379,SQL
+greenhouse:mongodb:8488379,Excel
+greenhouse:mongodb:8400945,Excel
+greenhouse:motional:8238599003,SQL
+greenhouse:motional:8238599003,Python
+greenhouse:motional:8238599003,Machine learning
+greenhouse:motional:8240747003,Python
+greenhouse:motional:8240747003,Machine learning
+greenhouse:motional:8238937003,SQL
+greenhouse:motional:8238937003,Python
+greenhouse:pinterest:8138097,SQL
+greenhouse:pinterest:8138097,Python
+greenhouse:pinterest:8138097,R
+greenhouse:pinterest:8138097,Statistics
+greenhouse:pinterest:8138097,Machine learning
+greenhouse:pinterest:8140169,SQL
+greenhouse:pinterest:8140169,Python
+greenhouse:pinterest:8140169,R
+greenhouse:pinterest:8140169,Statistics
+greenhouse:pinterest:8140169,Machine learning
+greenhouse:pinterest:8214783,SQL
+greenhouse:pinterest:8214783,Excel
+greenhouse:pinterest:8214783,Tableau
+greenhouse:pinterest:8214783,Power BI
+greenhouse:pinterest:8214783,Statistics
+greenhouse:pinterest:8474621,SQL
+greenhouse:pinterest:8474621,Python
+greenhouse:pinterest:8474621,Excel
+greenhouse:pinterest:8474621,Tableau
+greenhouse:planetlabs:8255987,SQL
+greenhouse:planetlabs:8255987,Python
+greenhouse:planetlabs:8337790,Python
+greenhouse:planetlabs:8337790,Machine learning
+greenhouse:planetlabs:8393043,Python
+greenhouse:planetlabs:8263932,SQL
+greenhouse:planetlabs:8263932,Excel
+greenhouse:planetlabs:8263932,Tableau
+greenhouse:planetlabs:8263932,Power BI
+greenhouse:purestorage:8315256,Excel
+greenhouse:purestorage:8237850,SQL
+greenhouse:purestorage:8237850,Python
+greenhouse:purestorage:8237850,Statistics
+greenhouse:purestorage:8237850,Machine learning
+greenhouse:purestorage:8356594,Machine learning
+greenhouse:qualtrics:8279179,Excel
+greenhouse:qualtrics:8279179,Power BI
+greenhouse:reddit:8282760,SQL
+greenhouse:reddit:8282760,Python
+greenhouse:relativity:8909695002,Python
+greenhouse:relativity:8909695002,R
+greenhouse:riotgames:8356716,SQL
+greenhouse:riotgames:8356716,Python
+greenhouse:riotgames:8356372,SQL
+greenhouse:riotgames:8356372,Python
+greenhouse:riotgames:8356372,Tableau
+greenhouse:riotgames:8356372,Statistics
+greenhouse:ripple:8328949,R
+greenhouse:ripple:8328928,R
+greenhouse:ripple:8328916,R
+greenhouse:ripple:8328926,R
+greenhouse:ripple:7980840,R
+greenhouse:robinhood:8379685,Excel
+greenhouse:robinhood:8464636,SQL
+greenhouse:robinhood:8464636,Python
+greenhouse:robinhood:8464636,Tableau
+greenhouse:robinhood:8502582,SQL
+greenhouse:robinhood:8502582,Python
+greenhouse:robinhood:8502582,Machine learning
+greenhouse:robinhood:8477149,SQL
+greenhouse:robinhood:8477149,Python
+greenhouse:robinhood:8477149,Tableau
+greenhouse:robinhood:8477149,Statistics
+greenhouse:robinhood:8469660,SQL
+greenhouse:robinhood:8430220,Excel
+greenhouse:roblox:8347779,Python
+greenhouse:roblox:8347779,Statistics
+greenhouse:roblox:8347779,Machine learning
+greenhouse:roblox:8379556,Python
+greenhouse:roblox:8379556,Statistics
+greenhouse:roblox:8379556,Machine learning
+greenhouse:roblox:8384186,Statistics
+greenhouse:roblox:8384186,Machine learning
+greenhouse:roblox:8242619,SQL
+greenhouse:roblox:8242619,Python
+greenhouse:roblox:8242619,R
+greenhouse:roblox:8242619,Statistics
+greenhouse:roblox:8242619,Machine learning
+greenhouse:roblox:8168881,Python
+greenhouse:roblox:8159857,Python
+greenhouse:roblox:8395051,SQL
+greenhouse:rocketlab:8232182003,SQL
+greenhouse:rocketlab:8232182003,Python
+greenhouse:rocketlab:8232182003,Power BI
+greenhouse:rocketlab:7986820003,Python
+greenhouse:rocketlab:7595715003,Python
+greenhouse:rubrik:8314058,SQL
+greenhouse:salesloft:8114019,Excel
+greenhouse:samsara:7922530,SQL
+greenhouse:samsara:7922530,Python
+greenhouse:samsara:7922530,Statistics
+greenhouse:samsara:7858719,SQL
+greenhouse:samsara:7858719,Python
+greenhouse:sigmacomputing:7809973003,SQL
+greenhouse:sigmacomputing:7809973003,Python
+greenhouse:sigmacomputing:7809974003,SQL
+greenhouse:sigmacomputing:7809974003,Python
+greenhouse:snorkelai:5811245004,Python
+greenhouse:snorkelai:5811245004,Machine learning
+greenhouse:sofi:8221696003,Excel
+greenhouse:sofi:7979520003,Excel
+greenhouse:sofi:8002649003,SQL
+greenhouse:sofi:8002649003,Python
+greenhouse:sofi:8002649003,Tableau
+greenhouse:sofi:8002649003,Statistics
+greenhouse:spacex:8946059002,SQL
+greenhouse:spacex:8946059002,Python
+greenhouse:spacex:8946059002,Statistics
+greenhouse:spacex:8877827002,Excel
+greenhouse:spacex:8877821002,Excel
+greenhouse:spacex:8948347002,SQL
+greenhouse:spacex:8948347002,Python
+greenhouse:spacex:8948347002,R
+greenhouse:spacex:8948347002,Tableau
+greenhouse:spacex:8948347002,Power BI
+greenhouse:spacex:8948347002,Statistics
+greenhouse:spacex:8967351002,SQL
+greenhouse:spacex:8967351002,Python
+greenhouse:spacex:8967351002,R
+greenhouse:spacex:8967351002,Excel
+greenhouse:spacex:8967351002,Tableau
+greenhouse:spacex:8967351002,Power BI
+greenhouse:spacex:8967351002,Statistics
+greenhouse:spacex:8965291002,SQL
+greenhouse:spacex:8965291002,Python
+greenhouse:spacex:8965291002,Power BI
+greenhouse:spacex:8974927002,SQL
+greenhouse:spacex:8974927002,Python
+greenhouse:spacex:8974927002,Excel
+greenhouse:spacex:8974927002,Tableau
+greenhouse:spacex:8974927002,Power BI
+greenhouse:spacex:8966448002,SQL
+greenhouse:spacex:8966448002,Python
+greenhouse:spacex:8966448002,Tableau
+greenhouse:spacex:8944758002,Excel
+greenhouse:spacex:8633150002,Excel
+greenhouse:spacex:8784022002,SQL
+greenhouse:spacex:8784022002,Python
+greenhouse:spacex:8784022002,Power BI
+greenhouse:spacex:8946048002,SQL
+greenhouse:spacex:8946048002,Python
+greenhouse:spacex:8920514002,Python
+greenhouse:spacex:8920514002,Machine learning
+greenhouse:spacex:8694609002,SQL
+greenhouse:spacex:8694609002,Python
+greenhouse:spacex:8694609002,Machine learning
+greenhouse:spacex:8938027002,SQL
+greenhouse:spacex:8938027002,Python
+greenhouse:spacex:8938027002,Tableau
+greenhouse:spacex:8938027002,Power BI
+greenhouse:spacex:8938027002,Statistics
+greenhouse:spacex:8938027002,Machine learning
+greenhouse:spacex:8946222002,SQL
+greenhouse:spacex:8946222002,Python
+greenhouse:spacex:8946222002,Tableau
+greenhouse:spacex:8946222002,Power BI
+greenhouse:spacex:8967220002,Excel
+greenhouse:spacex:8967231002,Excel
+greenhouse:spacex:8946053002,Excel
+greenhouse:spacex:8967228002,Excel
+greenhouse:spacex:8967230002,Excel
+greenhouse:spacex:8918421002,SQL
+greenhouse:spacex:8918421002,Excel
+greenhouse:spacex:8918421002,Tableau
+greenhouse:spacex:8918421002,Power BI
+greenhouse:spacex:8918421002,Statistics
+greenhouse:spacex:8917583002,SQL
+greenhouse:spacex:8917583002,Excel
+greenhouse:spacex:8917583002,Tableau
+greenhouse:spacex:8917583002,Power BI
+greenhouse:spacex:8917583002,Statistics
+greenhouse:spacex:8940627002,SQL
+greenhouse:spacex:8940627002,Excel
+greenhouse:spacex:8940627002,Tableau
+greenhouse:spacex:8940627002,Power BI
+greenhouse:spacex:8940627002,Statistics
+greenhouse:spacex:8989110002,SQL
+greenhouse:spacex:8989110002,Statistics
+greenhouse:spacex:8989102002,SQL
+greenhouse:spacex:8989102002,Statistics
+greenhouse:spacex:8983424002,SQL
+greenhouse:spacex:8983424002,Statistics
+greenhouse:spacex:8989101002,SQL
+greenhouse:spacex:8989101002,Statistics
+greenhouse:spacex:8746439002,Python
+greenhouse:spacex:8746439002,Power BI
+greenhouse:spacex:8746439002,Statistics
+greenhouse:spacex:8746439002,Machine learning
+greenhouse:spacex:8656465002,Python
+greenhouse:spacex:8656465002,Power BI
+greenhouse:spacex:8656465002,Statistics
+greenhouse:spacex:8656465002,Machine learning
+greenhouse:spacex:8946162002,SQL
+greenhouse:spacex:8946162002,Python
+greenhouse:spacex:8643531002,SQL
+greenhouse:spacex:8643531002,Python
+greenhouse:spacex:8876661002,SQL
+greenhouse:spacex:8876661002,Excel
+greenhouse:spacex:8876661002,Tableau
+greenhouse:spacex:8876661002,Power BI
+greenhouse:spacex:8605143002,Python
+greenhouse:spacex:8973360002,Python
+greenhouse:spacex:8880868002,SQL
+greenhouse:spacex:8880868002,Python
+greenhouse:spacex:8946069002,SQL
+greenhouse:spacex:8946069002,Python
+greenhouse:spacex:8631217002,Python
+greenhouse:spacex:8631217002,Power BI
+greenhouse:spacex:8631217002,Statistics
+greenhouse:spacex:8631217002,Machine learning
+greenhouse:spacex:8640537002,SQL
+greenhouse:spacex:8640537002,Python
+greenhouse:spacex:8640537002,Power BI
+greenhouse:spacex:8640537002,Statistics
+greenhouse:spacex:8640537002,Machine learning
+greenhouse:spacex:8927919002,Python
+greenhouse:spacex:8927919002,Statistics
+greenhouse:spacex:8927919002,Machine learning
+greenhouse:spacex:8986955002,Python
+greenhouse:spacex:8717350002,Python
+greenhouse:spacex:8581299002,Python
+greenhouse:spacex:8940439002,SQL
+greenhouse:spacex:8940439002,Python
+greenhouse:spacex:8940439002,Tableau
+greenhouse:spacex:8940439002,Power BI
+greenhouse:spacex:8969125002,SQL
+greenhouse:spacex:8969125002,Python
+greenhouse:spacex:8861956002,Excel
+greenhouse:spacex:8957046002,Python
+greenhouse:spacex:8957046002,Excel
+greenhouse:spacex:8957048002,Python
+greenhouse:spacex:8957048002,Excel
+greenhouse:spacex:8957042002,Python
+greenhouse:spacex:8957042002,Excel
+greenhouse:spacex:8946216002,Python
+greenhouse:spacex:8946216002,Excel
+greenhouse:stripe:8354560,SQL
+greenhouse:stripe:5601881,SQL
+greenhouse:stripe:5601881,Python
+greenhouse:stripe:5601881,Statistics
+greenhouse:stripe:8325189,SQL
+greenhouse:stripe:8325189,Python
+greenhouse:stripe:8325189,Tableau
+greenhouse:stripe:8325189,Power BI
+greenhouse:stripe:8230306,SQL
+greenhouse:stripe:8230306,Excel
+greenhouse:stripe:8230306,Tableau
+greenhouse:stripe:8175824,SQL
+greenhouse:stripe:8164674,SQL
+greenhouse:stripe:8164674,Python
+greenhouse:stripe:8164674,Excel
+greenhouse:stripe:8164674,Tableau
+greenhouse:stripe:8144262,SQL
+greenhouse:stripe:8144262,Tableau
+greenhouse:tanium:8176472,Python
+greenhouse:tanium:8176472,Statistics
+greenhouse:tanium:8176472,Machine learning
+greenhouse:toast:8406780,SQL
+greenhouse:toast:8406780,Excel
+greenhouse:toast:8494905,SQL
+greenhouse:toast:8494905,Python
+greenhouse:toast:8494905,R
+greenhouse:toast:8494905,Tableau
+greenhouse:toast:8494905,Statistics
+greenhouse:twitch:8953490002,SQL
+greenhouse:twitch:8953490002,Python
+greenhouse:twitch:8953490002,Statistics
+greenhouse:twitch:8953490002,Machine learning
+greenhouse:verkada:5313274007,SQL
+greenhouse:verkada:4129304007,Python
+greenhouse:waymo:8257205,SQL
+greenhouse:waymo:8257205,Python
+greenhouse:waymo:8221956,SQL
+greenhouse:waymo:8221956,Python
+greenhouse:waymo:8221956,R
+greenhouse:waymo:8221956,Statistics
+greenhouse:waymo:8221956,Machine learning
+greenhouse:waymo:8197899,Machine learning
+greenhouse:waymo:7455592,SQL
+greenhouse:waymo:7455592,Python
+greenhouse:waymo:7455592,R
+greenhouse:waymo:7455592,Statistics
+greenhouse:waymo:7455592,Machine learning
+lever:angellist:6a9e3c16-15c7-4fa5-91ab-9862005479c1,SQL
+lever:certik:afd3ad02-a1e1-42a1-a2f8-b6c1d0353049,SQL
+lever:certik:afd3ad02-a1e1-42a1-a2f8-b6c1d0353049,Python
+lever:certik:afd3ad02-a1e1-42a1-a2f8-b6c1d0353049,Excel
+lever:crypto:bd4c7626-c095-452a-a865-7cfe5214485b,SQL
+lever:crypto:bd4c7626-c095-452a-a865-7cfe5214485b,Python
+lever:crypto:70f68cf9-7411-4287-bce5-eea4db10d8ac,SQL
+lever:crypto:70f68cf9-7411-4287-bce5-eea4db10d8ac,Python
+lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,SQL
+lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,Python
+lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,Excel
+lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,Statistics
+lever:matchgroup:532a9890-d9c5-4898-bf21-35dbfce85bba,Machine learning
+lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,SQL
+lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,Python
+lever:matchgroup:573621f6-9931-4e39-840a-1d04171be2ff,Statistics
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,SQL
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Python
+lever:matchgroup:48bf7d04-8325-471d-b328-cbf2078fc624,Excel
+lever:palantir:9aadca04-df88-4b46-95d8-c3b2628b30b0,Python
+lever:palantir:1b690123-1766-4e75-a0ef-0f58afa864b4,SQL
+lever:palantir:1b690123-1766-4e75-a0ef-0f58afa864b4,Python
+lever:palantir:26032bad-d713-429d-8b04-2de7db93b5c3,Excel
+lever:palantir:66955c3b-c530-4c4a-9d48-63b4aad61b9c,Excel
+lever:palantir:45e4617d-d658-4b30-8dc9-378ca84a027a,Python
+lever:ro:3910baa9-f961-4380-ad0a-01deec07f7a2,SQL
+lever:veeva:bd25fa26-0de8-496c-98a4-38101dfeadb1,Machine learning
+lever:veeva:9c65ec56-b373-4579-9133-23d717723fac,SQL
+lever:veeva:9c65ec56-b373-4579-9133-23d717723fac,Python
+lever:veeva:9c65ec56-b373-4579-9133-23d717723fac,R
+lever:veeva:9c65ec56-b373-4579-9133-23d717723fac,Statistics
+lever:veeva:bc3d2f55-c670-4e6e-95d9-734549ec95c5,SQL
+lever:veeva:bc3d2f55-c670-4e6e-95d9-734549ec95c5,Python
+lever:veeva:bc3d2f55-c670-4e6e-95d9-734549ec95c5,R
+lever:veeva:bc3d2f55-c670-4e6e-95d9-734549ec95c5,Statistics
+lever:veeva:0893f708-83d9-4a62-8011-5223ec3d373b,SQL
+lever:veeva:0893f708-83d9-4a62-8011-5223ec3d373b,Python
+lever:veeva:2f1ed4cd-5999-47a0-8c06-38898fed4711,SQL
+lever:veeva:2f1ed4cd-5999-47a0-8c06-38898fed4711,Python
+lever:veeva:2803a9e9-f1db-4729-bc59-9b0197be51b0,SQL
+lever:veeva:2803a9e9-f1db-4729-bc59-9b0197be51b0,Python
+lever:veeva:44be4bc4-cb38-4c80-80be-80f35f58f83b,SQL
+lever:veeva:21f59f09-582f-466c-b1bf-3549059352a8,SQL
+lever:veeva:6ce96f00-ba0e-48c5-89e7-bc4a69098ae7,SQL
+lever:veeva:28c47d34-3ad6-4485-85a9-686b4239b9ea,SQL
+lever:veeva:28c47d34-3ad6-4485-85a9-686b4239b9ea,Python
+lever:veeva:28c47d34-3ad6-4485-85a9-686b4239b9ea,Excel
+lever:veeva:e5acc546-7687-43c4-baba-0cedee4fbffd,SQL
+lever:veeva:3e1462d4-c92a-4460-a61f-177bf7e462b5,SQL
+lever:veeva:3e1462d4-c92a-4460-a61f-177bf7e462b5,Excel
+lever:veeva:92d076b4-d13d-4319-8d7f-81a9fbe5b7c2,SQL
+lever:veeva:92d076b4-d13d-4319-8d7f-81a9fbe5b7c2,Tableau
+lever:veeva:92d076b4-d13d-4319-8d7f-81a9fbe5b7c2,Power BI
+lever:veeva:cafe3b22-bee1-4bd8-aabd-e61b9ae15e80,SQL
+lever:veeva:cafe3b22-bee1-4bd8-aabd-e61b9ae15e80,Tableau
+lever:veeva:cafe3b22-bee1-4bd8-aabd-e61b9ae15e80,Power BI
+lever:zoox:85ac55ee-0fdf-4b17-b57f-b09ce0defebe,SQL
+lever:zoox:85ac55ee-0fdf-4b17-b57f-b09ce0defebe,Python
+lever:zoox:85ac55ee-0fdf-4b17-b57f-b09ce0defebe,R
+lever:zoox:85ac55ee-0fdf-4b17-b57f-b09ce0defebe,Excel
+lever:zoox:c6d372ce-1203-4d34-bd3e-f637e7d23483,SQL
+lever:zoox:c6d372ce-1203-4d34-bd3e-f637e7d23483,Python
+lever:zoox:c6d372ce-1203-4d34-bd3e-f637e7d23483,Machine learning
+lever:zoox:85c6aec7-8da2-445d-9c4d-812365dbce97,SQL
+lever:zoox:85c6aec7-8da2-445d-9c4d-812365dbce97,Python
+lever:zoox:85c6aec7-8da2-445d-9c4d-812365dbce97,Statistics
+lever:zoox:85c6aec7-8da2-445d-9c4d-812365dbce97,Machine learning
+lever:zoox:acaafc9a-486d-4045-80d7-12b09e39330e,SQL
+lever:zoox:acaafc9a-486d-4045-80d7-12b09e39330e,Python
+lever:zoox:acaafc9a-486d-4045-80d7-12b09e39330e,Statistics
+lever:zoox:acaafc9a-486d-4045-80d7-12b09e39330e,Machine learning
+lever:zoox:87877cf4-3ac8-45d5-90fb-2ef7f223c068,SQL
+lever:zoox:87877cf4-3ac8-45d5-90fb-2ef7f223c068,Python
+lever:zoox:87877cf4-3ac8-45d5-90fb-2ef7f223c068,Statistics
+lever:zoox:87877cf4-3ac8-45d5-90fb-2ef7f223c068,Machine learning
+lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db,SQL
+lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db,Python
+lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db,R
+lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db,Statistics
+lever:zoox:0f42ac76-3821-4805-8b59-446477d1e1db,Machine learning
+lever:zoox:254559af-8372-403b-8220-9b49af400361,Python
+lever:zoox:254559af-8372-403b-8220-9b49af400361,Machine learning
+lever:zoox:d1c0a2f1-489f-4a6f-a2cf-54c14aab7cea,Excel
+lever:zoox:eacbb34f-e823-4827-90bf-bc8044b660b1,SQL
+lever:zoox:eacbb34f-e823-4827-90bf-bc8044b660b1,Python
+lever:zoox:eacbb34f-e823-4827-90bf-bc8044b660b1,R
+lever:zoox:eacbb34f-e823-4827-90bf-bc8044b660b1,Excel
+lever:zoox:eacbb34f-e823-4827-90bf-bc8044b660b1,Tableau
+lever:zoox:b8eefee3-f699-4cc6-881c-0a4b739b50d0,Excel
+lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d,SQL
+lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d,Python
+lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d,Statistics
+lever:zoox:1e4756a9-74a7-4406-b5d5-6c708db9d92d,Machine learning
+lever:zoox:7bf2a9b3-8aa5-4950-b8b8-14306ef1069f,SQL
+lever:zoox:7bf2a9b3-8aa5-4950-b8b8-14306ef1069f,Python
+lever:zoox:7bf2a9b3-8aa5-4950-b8b8-14306ef1069f,Tableau
+lever:zoox:7bf2a9b3-8aa5-4950-b8b8-14306ef1069f,Machine learning
+lever:zoox:c2abc555-0105-4eda-b9c9-5c9ee28703e7,Machine learning
+lever:zoox:8102c816-7ce1-49c8-8093-f46c8074652c,Statistics
+lever:zoox:8102c816-7ce1-49c8-8093-f46c8074652c,Machine learning
+lever:zoox:5a4eb127-a3fd-4927-8f71-0cb06bcc44da,Machine learning
+ashby:1password:6d3acd23-5a6d-4e38-bf5a-bee4d9a3460b,Excel
+ashby:1password:6d3acd23-5a6d-4e38-bf5a-bee4d9a3460b,Machine learning
+ashby:1x:dde9aabc-bfed-4e12-b339-376458dca50e,Python
+ashby:1x:a0eb8115-7c42-4f60-99c6-5144547a88de,SQL
+ashby:1x:a0eb8115-7c42-4f60-99c6-5144547a88de,Excel
+ashby:1x:a0eb8115-7c42-4f60-99c6-5144547a88de,Tableau
+ashby:1x:a0eb8115-7c42-4f60-99c6-5144547a88de,Power BI
+ashby:anrok:5228fe46-62f7-4950-aac4-c72a54c849ee,SQL
+ashby:anyscale:01aef589-e268-4b22-b513-d1f9f076210f,Python
+ashby:baseten:c2ba6c50-d282-4478-98e9-668f94facde8,Machine learning
+ashby:baseten:f160637f-b6bf-4f69-a8bd-862a3a3a8b0d,SQL
+ashby:baseten:f160637f-b6bf-4f69-a8bd-862a3a3a8b0d,Machine learning
+ashby:baseten:68401d04-ff32-492e-9258-2b32c5507c06,SQL
+ashby:baseten:68401d04-ff32-492e-9258-2b32c5507c06,Python
+ashby:baseten:68401d04-ff32-492e-9258-2b32c5507c06,Statistics
+ashby:baseten:68401d04-ff32-492e-9258-2b32c5507c06,Machine learning
+ashby:baseten:ee81ef97-b9b6-480c-ab01-4952150b264e,SQL
+ashby:baseten:ee81ef97-b9b6-480c-ab01-4952150b264e,Machine learning
+ashby:campfire:2b30b7a1-3649-40e5-804a-ea07bfc94318,SQL
+ashby:campfire:2b30b7a1-3649-40e5-804a-ea07bfc94318,Python
+ashby:cerebras:197ab2bf-2079-4487-aacb-9ebca2848318,SQL
+ashby:cerebras:197ab2bf-2079-4487-aacb-9ebca2848318,Python
+ashby:cognition:9ef920ff-de3d-4b5d-8733-f3bf92763b0f,SQL
+ashby:cognition:9ef920ff-de3d-4b5d-8733-f3bf92763b0f,Python
+ashby:cognition:9ef920ff-de3d-4b5d-8733-f3bf92763b0f,Statistics
+ashby:cohere:6aa3cb2b-ee8b-4c92-b505-3a7509f80d7f,Python
+ashby:cohere:603cdc81-013f-48fb-98f1-ec3e69e0bfbf,SQL
+ashby:crusoe:f77006c7-a8cd-49b5-9216-8a661962afbc,Excel
+ashby:crusoe:07a5c2e7-f4f0-4201-8942-db9bb69a6731,Python
+ashby:crusoe:07a5c2e7-f4f0-4201-8942-db9bb69a6731,Statistics
+ashby:crusoe:d3a40fbc-0fdb-495a-a8ce-5d1adaf8a795,Python
+ashby:crusoe:d3a40fbc-0fdb-495a-a8ce-5d1adaf8a795,Statistics
+ashby:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec,SQL
+ashby:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec,Python
+ashby:decagon:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec,Statistics
+ashby:docker:a5d44ba7-1f43-43cf-bbc3-498c78acdb0a,SQL
+ashby:docker:a5d44ba7-1f43-43cf-bbc3-498c78acdb0a,Tableau
+ashby:docker:0772fe6c-5146-4e72-ac69-4ae4a3c434ce,Excel
+ashby:genesis:9e3c06f0-109b-42d2-b69c-8f0e33ee3b8c,Python
+ashby:genesis:adddc742-6fc1-45fd-9c30-f198cb762998,Machine learning
+ashby:harvey:1321b20d-d6f8-4bdb-b2de-ec33c0948b53,SQL
+ashby:harvey:1321b20d-d6f8-4bdb-b2de-ec33c0948b53,Python
+ashby:harvey:1321b20d-d6f8-4bdb-b2de-ec33c0948b53,Statistics
+ashby:harvey:7e75a1a6-1884-4772-86c2-2ea4d6a7a08d,Python
+ashby:harvey:7e75a1a6-1884-4772-86c2-2ea4d6a7a08d,Statistics
+ashby:harvey:46912896-5a97-4955-ae27-1b110b3487ec,Python
+ashby:harvey:46912896-5a97-4955-ae27-1b110b3487ec,Statistics
+ashby:harvey:46912896-5a97-4955-ae27-1b110b3487ec,Machine learning
+ashby:harvey:9a3eefb5-fe39-40a3-a70c-62de8e7493f3,SQL
+ashby:harvey:9a3eefb5-fe39-40a3-a70c-62de8e7493f3,Python
+ashby:harvey:43c53e4d-2808-4f2a-a542-dc9501daf1a0,SQL
+ashby:harvey:43c53e4d-2808-4f2a-a542-dc9501daf1a0,Python
+ashby:harvey:ec87ff51-18b7-4c47-8e17-056e214b3bf3,SQL
+ashby:harvey:ec87ff51-18b7-4c47-8e17-056e214b3bf3,Python
+ashby:lambda:c0116ab6-9ec2-4189-9f07-e9dd284222b6,SQL
+ashby:lambda:c0116ab6-9ec2-4189-9f07-e9dd284222b6,Machine learning
+ashby:lambda:1cdab162-9107-4a6a-9b06-4294b7e684cd,Python
+ashby:lambda:1cdab162-9107-4a6a-9b06-4294b7e684cd,Machine learning
+ashby:lambda:7b851647-7146-462a-a3ed-ea7edded7dd4,SQL
+ashby:lambda:7b851647-7146-462a-a3ed-ea7edded7dd4,Python
+ashby:lambda:7b851647-7146-462a-a3ed-ea7edded7dd4,R
+ashby:lambda:7b851647-7146-462a-a3ed-ea7edded7dd4,Machine learning
+ashby:lovable:d92292d5-a9f5-4637-9d86-77e95bf66970,SQL
+ashby:lovable:d92292d5-a9f5-4637-9d86-77e95bf66970,Python
+ashby:modal:a518f2cd-e0c7-4105-9004-d7971f7b1daf,SQL
+ashby:modal:a518f2cd-e0c7-4105-9004-d7971f7b1daf,Python
+ashby:modal:dd6fe63b-8265-474e-b1f0-fcc1c5a28daf,SQL
+ashby:modal:dd6fe63b-8265-474e-b1f0-fcc1c5a28daf,Python
+ashby:notion:92de7ece-b7d9-4b2a-b9cb-b978cc690a46,Excel
+ashby:notion:73a71747-28d3-4dda-a718-77336056e687,SQL
+ashby:notion:73a71747-28d3-4dda-a718-77336056e687,Python
+ashby:notion:a44f0b68-2840-4fe6-ab39-72fa3797ece4,SQL
+ashby:notion:a44f0b68-2840-4fe6-ab39-72fa3797ece4,Python
+ashby:notion:a44f0b68-2840-4fe6-ab39-72fa3797ece4,R
+ashby:numeric:f508976c-a20b-4ac4-a103-4c30d65b81eb,SQL
+ashby:numeric:f508976c-a20b-4ac4-a103-4c30d65b81eb,Python
+ashby:numeric:47b4e39c-3286-4d04-b3fd-6709ce0e7223,SQL
+ashby:numeric:47b4e39c-3286-4d04-b3fd-6709ce0e7223,Python
+ashby:openai:f763c6b3-5167-4a67-b691-4c3fa2c44156,Machine learning
+ashby:openai:fc5bbc77-a30c-4e7a-9acc-8a2e748545b4,Python
+ashby:openai:f6cada21-0f54-4d8a-884e-e3c64edd4789,SQL
+ashby:openai:f6cada21-0f54-4d8a-884e-e3c64edd4789,Python
+ashby:openai:f6cada21-0f54-4d8a-884e-e3c64edd4789,Statistics
+ashby:openai:460b4295-3803-4dda-983d-3b0fea0b0fc4,Python
+ashby:openai:e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92,Python
+ashby:openai:e90a44a7-fc2e-49bf-aec4-d43b9e3d8e92,Statistics
+ashby:openai:2796d32a-9f7c-4008-a2c5-50dd53b0f2fe,Python
+ashby:openai:2796d32a-9f7c-4008-a2c5-50dd53b0f2fe,Statistics
+ashby:openai:90c711dc-5f50-46e3-a5ab-82359a56d683,SQL
+ashby:openai:90c711dc-5f50-46e3-a5ab-82359a56d683,Python
+ashby:openai:90c711dc-5f50-46e3-a5ab-82359a56d683,Statistics
+ashby:openai:1f9c3666-82c8-45a7-8d4b-633a265ce996,SQL
+ashby:openai:1f9c3666-82c8-45a7-8d4b-633a265ce996,Python
+ashby:openai:4948533f-1df6-49f7-af9e-a2da0e02ebca,SQL
+ashby:openai:4948533f-1df6-49f7-af9e-a2da0e02ebca,Python
+ashby:openai:4948533f-1df6-49f7-af9e-a2da0e02ebca,Statistics
+ashby:openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0,SQL
+ashby:openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0,Python
+ashby:openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0,R
+ashby:openai:f5dfd3aa-3bf6-49e2-b780-0da281a21533,SQL
+ashby:openai:f5dfd3aa-3bf6-49e2-b780-0da281a21533,Python
+ashby:openai:f5dfd3aa-3bf6-49e2-b780-0da281a21533,Machine learning
+ashby:openai:daabc150-f22c-421e-b30d-1a50fb4cede3,SQL
+ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992,SQL
+ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992,Python
+ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992,Statistics
+ashby:openai:0ca02747-5c97-432b-95c5-4b9099bce992,Machine learning
+ashby:openai:1f148786-2e00-472a-96b9-0b29015980e1,SQL
+ashby:openai:1f148786-2e00-472a-96b9-0b29015980e1,Python
+ashby:openai:1f148786-2e00-472a-96b9-0b29015980e1,Statistics
+ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8,SQL
+ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8,Python
+ashby:openai:5dce6671-9aa8-4c49-b263-b175a2a927f8,Machine learning
+ashby:openai:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e,SQL
+ashby:openai:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e,Python
+ashby:openai:bd1ac97f-20f9-4727-9f92-7064035a416f,SQL
+ashby:openai:bd1ac97f-20f9-4727-9f92-7064035a416f,Python
+ashby:openai:7b867d19-f018-4c08-8183-d2358b733ee5,SQL
+ashby:openai:7b867d19-f018-4c08-8183-d2358b733ee5,Python
+ashby:openai:782b0e3d-7ad3-46c9-98e2-d12af7710083,SQL
+ashby:openai:782b0e3d-7ad3-46c9-98e2-d12af7710083,Python
+ashby:openai:d624c7f1-5ad7-4e3b-941e-f9a4f81fb695,SQL
+ashby:openai:d624c7f1-5ad7-4e3b-941e-f9a4f81fb695,Python
+ashby:openai:6fd4c9f4-2599-4017-aed6-de901c9b1a62,Python
+ashby:openai:1c0ae0f8-2d2f-4a1d-8934-2925601e5015,SQL
+ashby:openai:1c0ae0f8-2d2f-4a1d-8934-2925601e5015,Python
+ashby:openai:1c0ae0f8-2d2f-4a1d-8934-2925601e5015,Statistics
+ashby:openai:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b,Python
+ashby:openai:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b,Statistics
+ashby:openai:c4052d28-33e9-48d1-88f7-cb9c545b6f7a,SQL
+ashby:openai:c4052d28-33e9-48d1-88f7-cb9c545b6f7a,Python
+ashby:openai:c4052d28-33e9-48d1-88f7-cb9c545b6f7a,Statistics
+ashby:openai:5fe183f5-e5cc-45e3-940f-b7ad4b207c18,SQL
+ashby:openai:5fe183f5-e5cc-45e3-940f-b7ad4b207c18,Python
+ashby:openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a,SQL
+ashby:openai:e9551d67-d247-483f-8e5b-1d6002ce9f3a,Python
+ashby:ramp:29b679a8-9990-48c1-b91e-001c566ced27,SQL
+ashby:ramp:29b679a8-9990-48c1-b91e-001c566ced27,Python
+ashby:sardine:69de7022-6ef3-4dbd-8cbe-29468ff27ddc,SQL
+ashby:sardine:641082af-8e20-498d-a646-4ec115ac5e6a,Python
+ashby:saronic:7adbf108-33b8-4c32-97ca-70cf2722b47e,Excel
+ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,SQL
+ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,Python
+ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,Tableau
+ashby:saronic:1543898a-e263-4057-87ca-c404f728aaa2,Power BI
+ashby:twenty:525c262d-1720-4bf6-9368-caa376d563a2,SQL
+ashby:twenty:525c262d-1720-4bf6-9368-caa376d563a2,Python
+ashby:watershed:94a4a3bf-5a8c-44e4-ab78-de855d875d23,SQL
+ashby:watershed:94a4a3bf-5a8c-44e4-ab78-de855d875d23,Python
+ashby:watershed:94a4a3bf-5a8c-44e4-ab78-de855d875d23,Excel
+ashby:wayve:424ef55e-7efc-45bd-8f8c-48b8b51cb617,SQL
+ashby:wayve:424ef55e-7efc-45bd-8f8c-48b8b51cb617,Python
+ashby:wayve:330f5ef2-63e5-4de1-aa2c-a7581a07ea1a,SQL
+ashby:wayve:330f5ef2-63e5-4de1-aa2c-a7581a07ea1a,Python
+ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,SQL
+ashby:whoop:66384960-0795-4311-a805-c5cc17c1280c,Statistics
+ashby:workos:26377b4d-b392-4fd7-b813-10c2920299f9,SQL
+ashby:workos:26377b4d-b392-4fd7-b813-10c2920299f9,Python
