@@ -16,7 +16,6 @@ US_PLACE = re.compile(
     r"|(?i:\b(new york|san francisco|los angeles|boston|chicago|seattle|san diego|atlanta|denver|washington|california|texas|michigan|detroit|ann arbor)\b)"
 )
 
-
 def is_us(location):
     for part in re.split(r"[;|/•]| or ", location):
         if US_NAMED.search(part):
@@ -33,6 +32,38 @@ QUERIES = {
 }
 
 
+ALIASES = {
+    "nyc": "New York",
+    "new york city": "New York",
+    "sf": "San Francisco",
+}
+NOT_CITIES = {"", "us", "usa", "united states"}
+
+
+def get_city(part):
+    text = re.sub(r"\([^)]*\)", "", part)  # drops (HQ), (US), etc.
+    text = re.sub(r"(?i)\b(office|bay area|hq)\b", "", text)
+    # "Massachusetts - Boston" -> "Boston"
+    pieces = [p for p in text.split(" - ") if not re.fullmatch(r"\s*[A-Z]{2}\s*", p)]
+    city = pieces[-1].split(",")[0].strip() if pieces else ""
+    if city.lower() in NOT_CITIES:
+        return None
+    city = ALIASES.get(city.lower(), city)
+    if city == "Washington" and re.search(r"D\.?C\b|District of Columbia", part):
+        return "Washington, DC"
+    return city
+
+
+def clean_location(location):
+    if re.search(r"(?i)remote", location):
+        return "Remote"
+    cities = {get_city(p) for p in re.split(r"[;|•/]| or ", location)}
+    cities.discard(None)
+    if len(cities) > 1:
+        return "Multiple locations"
+    return cities.pop() if cities else "Unspecified"
+
+
 def main():
     Path("data/exports").mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect("data/jobs.db")
@@ -47,6 +78,9 @@ def main():
     frames["jobs"] = jobs[keep]
     skills = frames["job_skills"]
     frames["job_skills"] = skills[skills["job_id"].isin(jobs[keep]["job_id"])]
+    frames["jobs"] = frames["jobs"].assign(
+        location_clean=frames["jobs"]["location"].map(clean_location)
+    )
 
     for name, df in frames.items():
         df.to_csv(f"data/exports/{name}.csv", index=False)
