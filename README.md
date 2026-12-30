@@ -14,7 +14,7 @@ An automated pipeline that collects non-senior level data and analyst postings f
 
 ## Key findings
 
-*As of ADD_DATE:*
+*As of 12/28/2026:*
 
 - **SQL** appears in 36% of open postings.
 - **San Francisco** is the most common city, with 106  postings.
